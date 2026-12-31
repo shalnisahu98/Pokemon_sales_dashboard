@@ -109,7 +109,7 @@ Users can interact with these slicers to filter the dashboard and explore differ
 
 ## 📷 Dashboard Preview
 
-![Pokémon Sales Dashboard](Screenshots/dashboard.png)
+<img width="974" height="556" alt="Screenshot 2026-12-31 150425" src="https://github.com/user-attachments/assets/e9df11bb-991b-49c5-b190-a96970f9096c" />
 
 ## 🔍 Business Insights
 
@@ -153,7 +153,7 @@ This project demonstrates how Power BI can transform raw sales data into meaning
 
 It showcases practical skills in Data Analytics and Business Intelligence.
 
-<img width="974" height="556" alt="Screenshot 2026-12-31 150425" src="https://github.com/user-attachments/assets/e9df11bb-991b-49c5-b190-a96970f9096c" />
+
 
 
 **Project Name:** Pokémon Sales Dashboard
